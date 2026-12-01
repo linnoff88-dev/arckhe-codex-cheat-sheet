@@ -88,10 +88,10 @@ This project is indexed by GitNexus as **codex-cheat-sheet** (175 symbols, 172 r
 
 | Resource | Use for |
 |----------|---------|
-| `gitnexus://repo/codex-cheat-sheet/context` | Codebase overview, check index freshness |
-| `gitnexus://repo/codex-cheat-sheet/clusters` | All functional areas |
-| `gitnexus://repo/codex-cheat-sheet/processes` | All execution flows |
-| `gitnexus://repo/codex-cheat-sheet/process/{name}` | Step-by-step execution trace |
+| `gitnexus://repo/arckhe-codex-cheat-sheet/context` | Codebase overview, check index freshness |
+| `gitnexus://repo/arckhe-codex-cheat-sheet/clusters` | All functional areas |
+| `gitnexus://repo/arckhe-codex-cheat-sheet/processes` | All execution flows |
+| `gitnexus://repo/arckhe-codex-cheat-sheet/process/{name}` | Step-by-step execution trace |
 
 ## CLI
 
