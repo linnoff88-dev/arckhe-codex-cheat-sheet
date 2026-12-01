@@ -26,7 +26,7 @@ A practical reference for using OpenAI Codex CLI effectively. Focuses on pattern
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-codex-cheat-sheet/
 
 ## Quick Start
 
