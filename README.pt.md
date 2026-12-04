@@ -8,7 +8,7 @@
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
+  <p><strong>Arckhé</strong></p>
 </div>
 
 
@@ -1018,5 +1018,5 @@ All commands and examples are verified against the [official OpenAI Codex docume
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
+  <p><strong>Arckhé</strong></p>
 </div>
