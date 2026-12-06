@@ -16,7 +16,7 @@ Uma referência prática para usar o OpenAI Codex CLI com eficiência. O foco s�
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-codex-cheat-sheet/
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-codex-cheat-sheet/guia/
 
 ## Início rápido
 

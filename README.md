@@ -1,4 +1,4 @@
-[![arckhe-codex-cheat-sheet — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-codex-cheat-sheet/)
+[![arckhe-codex-cheat-sheet — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-codex-cheat-sheet/guia/)
 
 <div align="center">
 
